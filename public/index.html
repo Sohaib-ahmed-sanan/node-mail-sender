@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulk Email Sender</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Bulk Email Sender</h2>
+    <p class="subtitle">Max 60 emails per batch</p>
+
+    <label>Subject</label>
+    <input type="text" id="subject" placeholder="Enter email subject" />
+
+    <label>Recipients (comma-separated)</label>
+    <textarea id="recipients" placeholder="email1@example.com, email2@example.com"></textarea>
+
+    <label>Email Content</label>
+    <textarea id="message" placeholder="Write your email content here..."></textarea>
+
+    <button id="sendBtn">Send Emails</button>
+
+    <p id="status"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
